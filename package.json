@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "jest --verbose",
-  "test-frontend": "npx playwright test"
+    "test:coverage": "jest --verbose --coverage",
+    "test-frontend": "npx playwright test"
   },
   "repository": {
     "type": "git",
